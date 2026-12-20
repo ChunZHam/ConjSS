@@ -1,0 +1,241 @@
+<?xml version='1.0'  encoding='utf-8' standalone='yes' ?>
+<PhasicsData xmnls='http://www.phasics.com/PhasicsData.xsd'>
+<DocumentProperties>
+<SoftwareName>SID4</SoftwareName>
+<Version>3.5.8</Version>
+<Created>2010-08-18  05:48:56PM</Created>
+<DecimalSeparator>.</DecimalSeparator>
+</DocumentProperties>
+<UserProfile>
+<Name>femtotrain</Name>
+<WaveLength>605</WaveLength>
+<SNPhasics>SID4-028b</SNPhasics>
+<UserProfilePath>C:\Program Files\SID4\user profiles\femtotrain</UserProfilePath>
+<ReferenceFilePath>C:\Program Files\SID4\user profiles\femtotrain\ID4L references\Refz3010-08-18_17h48m30s.tif</ReferenceFilePath>
+</UserProfile><SavedFiles>
+<Date>8/18/2010</Date>
+<Time>5:48:56 PM</Time>
+<InterferrogramFile>C:\Documents and Settings\root\My Documents\Josep\230330_RSL50-a_carac\00_00_00_40.tif</InterferrogramFile>
+<PhaseFile>C:\Documents and Settings\root\My Documents\Josep\230330_RSL50-a_carac\PHA 00_00_00_40.txt</PhaseFile>
+<IntensityFile>C:\Documents and Settings\root\My Documents\Josep\230330_RSL50-a_carac\INT 00_00_00_40.txt</IntensityFile>
+<MaskFile>C:\Documents and Settings\root\My Documents\Josep\230330_RSL50-a_carac\MSK 00_00_00_40.msk</MaskFile>
+</SavedFiles>
+
+<DataInfo>
+<Type>Phase</Type>
+<Mode></Mode>
+<PupilSize></PupilSize>
+<NData>2</NData>
+</DataInfo>
+<Data>
+<DataType>Phase</DataType>
+<Index></Index>
+<Label>PtV Phase</Label>
+<Value>1.913</Value>
+</Data>
+<Data>
+<DataType>Phase</DataType>
+<Index></Index>
+<Label>RMS Phase</Label>
+<Value>0.528</Value>
+</Data>
+
+<DataInfo>
+<Type>Intensity</Type>
+<Mode></Mode>
+<PupilSize></PupilSize>
+<NData>1</NData>
+</DataInfo>
+<Data>
+<DataType>Intensity</DataType>
+<Index></Index>
+<Label>Max Intensity</Label>
+<Value>3018</Value>
+</Data>
+<DataInfo>
+<Type>Mask</Type>
+<Mode>Manual</Mode>
+<PupilSize></PupilSize>
+<NData>4</NData>
+</DataInfo>
+<Data>
+<DataType>Mask</DataType>
+<Index>Set</Index>
+<Label>Rectangle</Label>
+<Value></Value>
+</Data>
+<Data>
+<DataType>Mask</DataType>
+<Index></Index>
+<Label>Width (pix)</Label>
+<Value>635</Value>
+</Data>
+<Data>
+<DataType>Mask</DataType>
+<Index></Index>
+<Label>Height (pix)</Label>
+<Value>474</Value>
+</Data>
+<Data>
+<DataType>Mask</DataType>
+<Index></Index>
+<Label>Center X (pix)</Label>
+<Value>322</Value>
+</Data>
+<Data>
+<DataType>Mask</DataType>
+<Index></Index>
+<Label>Center Y (pix)</Label>
+<Value>243</Value>
+</Data>
+<DataInfo>
+<Type>Tilt</Type>
+<Mode></Mode>
+<PupilSize></PupilSize>
+<NData>2</NData>
+</DataInfo>
+<Data>
+<DataType>Tilt</DataType>
+<Index></Index>
+<Label>Tilt X (mrad)</Label>
+<Value>-0.001</Value>
+</Data>
+<Data>
+<DataType>Tilt</DataType>
+<Index></Index>
+<Label>Tilt Y (mrad)</Label>
+<Value>0.004</Value>
+</Data>
+<DataInfo>
+<Type>FarField</Type>
+<Mode></Mode>
+<PupilSize></PupilSize>
+<NData>1</NData>
+</DataInfo>
+<Data>
+<DataType>FarField</DataType>
+<Index></Index>
+<Label>Strehl ratio</Label>
+<Value>0.163</Value>
+</Data>
+<DataInfo>
+<Type>Projection</Type>
+<Mode>Legendre</Mode>
+<PupilSize>3.493E+0 X 4.677E+0</PupilSize>
+<NData>18</NData>
+</DataInfo>
+<Data>
+<DataType>Projection</DataType>
+<Index>Set</Index>
+<Label>Legendre</Label>
+<Value>0</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index></Index>
+<Label>Mode (0=RMS,1=PtV)</Label>
+<Value>0</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index></Index>
+<Label>PupilSize (mm) Width</Label>
+<Value>3.493E+0</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index></Index>
+<Label>PupilSize (mm) Height</Label>
+<Value>4.677E+0</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>1</Index>
+<Label>P00</Label>
+<Value>4.990E-1</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>2</Index>
+<Label>P10</Label>
+<Value>1.322E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>3</Index>
+<Label>P01</Label>
+<Value>2.066E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>4</Index>
+<Label>P20</Label>
+<Value>-3.576E-1</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>5</Index>
+<Label>P11</Label>
+<Value>6.407E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>6</Index>
+<Label>P02</Label>
+<Value>-2.456E-1</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>7</Index>
+<Label>P30</Label>
+<Value>-3.656E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>8</Index>
+<Label>P21</Label>
+<Value>2.273E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>9</Index>
+<Label>P12</Label>
+<Value>-4.080E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>10</Index>
+<Label>P03</Label>
+<Value>-7.713E-4</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>11</Index>
+<Label>P40</Label>
+<Value>1.417E-1</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>12</Index>
+<Label>P31</Label>
+<Value>-5.209E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>13</Index>
+<Label>P22</Label>
+<Value>1.768E-1</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>14</Index>
+<Label>P13</Label>
+<Value>-2.264E-3</Value>
+</Data>
+<Data>
+<DataType>Projection</DataType>
+<Index>15</Index>
+<Label>P04</Label>
+<Value>4.089E-2</Value>
+</Data>
+</PhasicsData>

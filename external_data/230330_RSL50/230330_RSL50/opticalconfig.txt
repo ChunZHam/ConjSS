@@ -1,0 +1,4 @@
+wavelength=605 nm +-55nm
+mag=4*1 olympus*microscope
+camera=sid4
+T=25°C

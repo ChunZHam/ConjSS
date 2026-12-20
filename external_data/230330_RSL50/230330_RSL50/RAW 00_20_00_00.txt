@@ -1,0 +1,4 @@
+Phase	Phase	Intensity	Mask	Mask	Mask	Mask	Mask	Tilt	Tilt	FarField	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection	Projection
+			Set								Set				1	2	3	4	5	6	7	8	9	10	11	12	13	14	15
+PtV Phase	RMS Phase	Max Intensity	Rectangle	Width (pix)	Height (pix)	Center X (pix)	Center Y (pix)	Tilt X (mrad)	Tilt Y (mrad)	Strehl ratio	Legendre	Mode (0=RMS,1=PtV)	PupilSize (mm) Width	PupilSize (mm) Height	P00	P10	P01	P20	P11	P02	P30	P21	P12	P03	P40	P31	P22	P13	P04
+1.131	0.257	3016.000	0.000	635.000	474.000	322.000	243.000	-0.001	0.000	0.448	0.000	0.000	3.493	4.677	0.181	-0.000	-0.000	-0.142	0.001	-0.114	-0.002	0.001	-0.003	0.002	0.078	-0.001	0.095	-0.000	0.052

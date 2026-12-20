@@ -1,0 +1,15 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+
+This dataset is dedicated to the public domain under the Creative Commons CC0 1.0
+Universal Public Domain Dedication.
+
+To the extent possible under law, the authors have waived all copyright and related
+or neighboring rights to this dataset. You can copy, modify, distribute and use the
+data, even for commercial purposes, all without asking permission.
+
+Citing the associated article is appreciated but NOT required:
+Panadés, J. M.; Rutz, N.; Robert, H. M. L.; Steffen, R. T.; García-Guirado, J.;
+Tessier, G.; Quidant, R.; Berto, P. "Reconfigurable Integrated Thermo-Optics for
+Aberration Correction." ACS Photonics, 2024. DOI: 10.1021/acsphotonics.4c01290
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
