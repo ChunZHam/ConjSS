@@ -1,0 +1,7 @@
+# macOS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Exceeds GitHub's 100 MB per-file Git limit; hosted via GitHub Releases (v1.0.0)
+data/train.npz
