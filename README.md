@@ -20,7 +20,6 @@ See [DATASETS_AND_ATTRIBUTIONS.md](DATASETS_AND_ATTRIBUTIONS.md) for full proven
 - `run_ol_experiments.py`: Trains and evaluates `ResUNet-FTP`, `ConjSS` (`ResUNet`, `NAFNet`, `SwinIR`), and ablations (`Anchor only`, `Axial-only model`, `No stopband`, `Raw input`), saving `results/ol_metrics.json`.
 - `refresh_resunet_main.py`: Re-evaluates / refreshes the main `ConjSS` (`ResUNet`) checkpoint and metrics.
 - `run_iter_lbfgs.py`: Per-frame deterministic `Iter-LBFGS` solver baseline (`results/iter_lbfgs_metrics.json`).
-- `make_ol_figures.py`: Generates publication figures (`fig2_synthetic_comparison.png`, `fig3_sid4_comparison.png`, `fig4_neurons_comparison.png`).
 - `data/`: Synthetic datasets (`meta.npz`, `train.npz`, `val.npz`, `test_id.npz`, `test_usaf.npz`, `test_led.npz`).
 - `external_data/230330_RSL50/`: Phasics SID4 SmartLens dataset (`Exp-SID4`, Panadés *et al.*, *ACS Photonics* 2024 / Zenodo `21622221`, CC0 1.0).
 - `external_repos/`:
@@ -52,12 +51,9 @@ See [DATASETS_AND_ATTRIBUTIONS.md](DATASETS_AND_ATTRIBUTIONS.md) for full proven
 ## Reproduction Commands
 
 ```bash
-# 1. Regenerate figures from saved checkpoints and datasets
-python3 make_ol_figures.py
-
-# 2. Run per-frame Iter-LBFGS baseline (Table 3)
+# 1. Run per-frame Iter-LBFGS baseline (Table 3)
 python3 run_iter_lbfgs.py --max_iter 60
 
-# 3. Full training & evaluation suite (requires ~1 hour on Apple Silicon MPS)
+# 2. Full training & evaluation suite (requires ~1 hour on Apple Silicon MPS)
 python3 run_ol_experiments.py
 ```

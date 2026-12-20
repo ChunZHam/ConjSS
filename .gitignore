@@ -5,3 +5,6 @@ __pycache__/
 
 # Exceeds GitHub's 100 MB per-file Git limit; hosted via GitHub Releases (v1.0.0)
 data/train.npz
+
+# Local figure generation script (excluded from repo)
+make_ol_figures.py
